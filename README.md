@@ -1,0 +1,1 @@
+# Quikry_app_AdminPanel
